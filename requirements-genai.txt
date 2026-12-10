@@ -1,0 +1,3 @@
+# Optional GenAI layer (call briefs). Core ML works without these.
+anthropic                       # official Claude SDK
+sentence-transformers>=3.0      # only if RAG_BACKEND=hf (Hugging Face embeddings)
